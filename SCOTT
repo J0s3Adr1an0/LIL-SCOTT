@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Primera Página</title>
+</head>
+<body>
+    <h1>¡Hola, mundo!</h1>
+    <p>Esta es mi primera página web con HTML.</p>
+    
+    <h2>Sección de Enlace</h2>
+    <p>Visita <a href="https://www.example.com">mi sitio favorito</a>.</p>
+
+    <h2>Imagen</h2>
+    <img src="https://via.placeholder.com/150" alt="Imagen de ejemplo">
+
+    <h2>Lista</h2>
